@@ -9,8 +9,11 @@
 ## About the Project
 
 I wrote this script some time ago, when I was still learning Python. At the time, I came up with a random idea about encrypting text using numbers and arithmetic operations, and decided to try implementing it in code.
+
 Back then, I did not have a GitHub account, so I did not publish the code or document the project in a repository. I kept it until I eventually decided to share it here.
+
 The idea was not the result of in-depth research into cryptography. It was simply an idea that came to mind, and I wanted to implement it myself using the programming fundamentals I was learning.
+
 ## How Does the Idea Work?
 The idea is based on converting Latin letters, digits, and spaces into numerical codes, with each character assigned a unique three-digit code.
 
@@ -37,7 +40,9 @@ python cipher.py
 ## Notes
 
 This is an educational and experimental project. Its purpose is to implement a simple idea using Python and learn from the process.
+
 I do not consider this method a replacement for established encryption algorithms, and I do not recommend using it to protect sensitive data or information.
+
 Also, the existence of similar mathematical principles in previous algorithms does not necessarily mean that this experiment is the first implementation of them.
 
 ## License
