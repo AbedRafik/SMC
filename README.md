@@ -41,6 +41,8 @@ python cipher.py
 
 This is an educational and experimental project. Its purpose is to implement a simple idea using Python and learn from the process.
 
+I also used this tool for fun when chatting with friends on social media, mostly as a little joke.
+
 I do not consider this method a replacement for established encryption algorithms, and I do not recommend using it to protect sensitive data or information.
 
 Also, the existence of similar mathematical principles in previous algorithms does not necessarily mean that this experiment is the first implementation of them.
