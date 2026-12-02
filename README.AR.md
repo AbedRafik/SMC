@@ -1,7 +1,9 @@
 <h1 align="center">Simple Multiplication Cipher (SMC)</h1>
 
 <p align="center">
-  <a href="README.AR.md">العربية</a>  |  <a href="README.md">English</a>
+  <a><strong><u>العربية</u></strong></a> 
+  |
+  <a href="README.md">English</a>
 </p>
 
 ## عن المشروع
