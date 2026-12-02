@@ -43,7 +43,3 @@ Also, the existence of similar mathematical principles in previous algorithms do
 ## License
 
 ### [MIT](LICENSE)
-
----
-
-**A simple project from my Python learning days. I kept it and eventually decided to share it here.**
