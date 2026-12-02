@@ -1,2 +1,0 @@
-# SMC
-Simple Multiplication Cipher
